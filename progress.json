@@ -197,6 +197,18 @@
         "lunges",
         "cmwtfmlyo0"
       ]
+    },
+    "2026-12-04": {
+      "acceleration": [
+        "cone-taps",
+        "butt-kicks",
+        "high-knees"
+      ],
+      "stamina": [
+        "cmwtfmlyo0",
+        "lunges",
+        "squats"
+      ]
     }
   },
   "custom": {
@@ -243,6 +255,7 @@
     "d:2026-12-01": 1796150875122,
     "d:2026-12-02": 1796245350367,
     "d:2026-12-03": 1796319716517,
+    "d:2026-12-04": 1796676725453,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
