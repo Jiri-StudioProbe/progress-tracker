@@ -226,6 +226,12 @@
         "lunges",
         "squats"
       ]
+    },
+    "2026-12-09": {
+      "stamina": [
+        "lunges",
+        "slow-running"
+      ]
     }
   },
   "custom": {
@@ -274,6 +280,7 @@
     "d:2026-12-03": 1796319716517,
     "d:2026-12-04": 1796676729502,
     "d:2026-12-07": 1796676990873,
+    "d:2026-12-09": 1796828043967,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
