@@ -235,6 +235,29 @@
       "acceleration": [
         "cone-taps"
       ]
+    },
+    "2026-12-11": {
+      "shooting": [
+        "free-kicks",
+        "touch-and-shoot",
+        "quick-footwork-approach"
+      ],
+      "aggressive": [
+        "shielding-practice",
+        "fifty-fifty-race",
+        "king-of-the-hill"
+      ],
+      "stamina": [
+        "squats",
+        "lunges",
+        "slow-running"
+      ],
+      "acceleration": [
+        "cone-taps",
+        "butt-kicks",
+        "high-knees",
+        "run-on-the-spot"
+      ]
     }
   },
   "custom": {
@@ -284,6 +307,7 @@
     "d:2026-12-04": 1796676729502,
     "d:2026-12-07": 1796676990873,
     "d:2026-12-09": 1796834545680,
+    "d:2026-12-11": 1797011994347,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
