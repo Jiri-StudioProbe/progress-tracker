@@ -284,7 +284,9 @@
         "shielding-practice"
       ],
       "shooting": [
-        "free-kicks"
+        "free-kicks",
+        "touch-and-shoot",
+        "quick-footwork-approach"
       ]
     }
   },
@@ -336,7 +338,7 @@
     "d:2026-12-07": 1797012007915,
     "d:2026-12-09": 1796834545680,
     "d:2026-12-11": 1797011994347,
-    "d:2026-12-05": 1797012030034,
+    "d:2026-12-05": 1797012030936,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
