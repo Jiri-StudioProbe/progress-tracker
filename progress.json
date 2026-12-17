@@ -350,6 +350,17 @@
         "free-kicks",
         "quick-footwork-approach"
       ]
+    },
+    "2026-12-15": {
+      "acceleration": [
+        "cone-taps",
+        "butt-kicks",
+        "high-knees"
+      ],
+      "stamina": [
+        "squats",
+        "lunges"
+      ]
     }
   },
   "custom": {
@@ -404,6 +415,7 @@
     "d:2026-12-12": 1797084842038,
     "d:2026-12-13": 1797538432982,
     "d:2026-12-14": 1797538463979,
+    "d:2026-12-15": 1797538471261,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
