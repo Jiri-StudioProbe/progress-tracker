@@ -337,6 +337,10 @@
       ],
       "stamina": [
         "slow-running"
+      ],
+      "aggressive": [
+        "shielding-practice",
+        "fifty-fifty-race"
       ]
     }
   },
@@ -391,7 +395,7 @@
     "d:2026-12-05": 1797012030936,
     "d:2026-12-12": 1797084842038,
     "d:2026-12-13": 1797538432982,
-    "d:2026-12-14": 1797538449617,
+    "d:2026-12-14": 1797538453723,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
