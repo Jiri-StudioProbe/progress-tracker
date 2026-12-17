@@ -333,10 +333,13 @@
     "2026-12-14": {
       "acceleration": [
         "change-of-speed-dribbling",
-        "high-knees"
+        "high-knees",
+        "cone-taps"
       ],
       "stamina": [
-        "slow-running"
+        "slow-running",
+        "squats",
+        "lunges"
       ],
       "aggressive": [
         "shielding-practice",
@@ -400,7 +403,7 @@
     "d:2026-12-05": 1797012030936,
     "d:2026-12-12": 1797084842038,
     "d:2026-12-13": 1797538432982,
-    "d:2026-12-14": 1797538458944,
+    "d:2026-12-14": 1797538463979,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
