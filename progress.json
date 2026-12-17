@@ -344,7 +344,8 @@
       ],
       "shooting": [
         "touch-and-shoot",
-        "free-kicks"
+        "free-kicks",
+        "quick-footwork-approach"
       ]
     }
   },
@@ -399,7 +400,7 @@
     "d:2026-12-05": 1797012030936,
     "d:2026-12-12": 1797084842038,
     "d:2026-12-13": 1797538432982,
-    "d:2026-12-14": 1797538457334,
+    "d:2026-12-14": 1797538458944,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
