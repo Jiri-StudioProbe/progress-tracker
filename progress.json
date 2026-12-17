@@ -308,6 +308,16 @@
         "cone-taps",
         "butt-kicks"
       ]
+    },
+    "2026-12-13": {
+      "acceleration": [
+        "cone-taps",
+        "high-knees",
+        "run-on-the-spot"
+      ],
+      "stamina": [
+        "lunges"
+      ]
     }
   },
   "custom": {
@@ -360,6 +370,7 @@
     "d:2026-12-11": 1797011994347,
     "d:2026-12-05": 1797012030936,
     "d:2026-12-12": 1797084842038,
+    "d:2026-12-13": 1797538425389,
     "x:acceleration/run-on-the-spot": 1795448286829,
     "x:acceleration/butt-kicks": 1795448444861,
     "x:acceleration/cone-taps": 1795448789920,
